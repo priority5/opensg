@@ -645,9 +645,9 @@ MACRO(OSG_CONFIGURE_BOOST)
     ENDIF(NOT Boost_USE_STATIC_LIBS)
 
     IF(APPLE AND IOS)
-      FIND_PACKAGE(BoostIOS COMPONENTS filesystem system)
+      FIND_PACKAGE(BoostIOS COMPONENTS filesystem)
     ELSE()
-      FIND_PACKAGE(Boost COMPONENTS filesystem system)
+      FIND_PACKAGE(Boost COMPONENTS filesystem)
     ENDIF()
 
     IF(Boost_FOUND)
